@@ -1,0 +1,22 @@
+{
+    "name": "Argent",
+    "id": "argent",
+    "version": "1.0.0",
+    "description": "Install argent in the dev container",
+    "options": {
+        "version": {
+            "type": "string",
+            "default": "latest",
+            "description": "Version of @swmansion/argent to run via npx. Accepts an npm dist-tag or semver range (e.g. \"latest\", \"0.13.0\")."
+        },
+        "telemetry": {
+            "type": "boolean",
+            "default": true,
+            "description": "Allow Argent to collect anonymous usage telemetry. When false, runs init with --no-telemetry."
+        }
+    },
+    "installsAfter": [
+        "ghcr.io/devcontainers/features/common-utils",
+        "ghcr.io/devcontainers/features/node"
+    ]
+}
